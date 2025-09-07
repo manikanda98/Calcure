@@ -10,6 +10,7 @@ def convert_to_persian_date(year, month, day):
     import jdatetime
     persian_date =  jdatetime.date.fromgregorian(day=day, month=month, year=year)
     return persian_date.year, persian_date.month, persian_date.day
+    print("Added new statements")
 
 
 def convert_to_gregorian_date(year, month, day):
